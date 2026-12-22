@@ -3,6 +3,12 @@ const { add, multiply } = require("./math");
 
 const app = express();
 
+app.get("/", (req, res) => {
+    res.json({
+        message: "Node.js application deployed successfully"
+    });
+});
+
 app.get("/health", (req, res) => {
     res.json({
         status: "UP",
